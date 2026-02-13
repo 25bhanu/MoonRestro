@@ -1,0 +1,49 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>SignIn</title>
+        <link rel="stylesheet" href="sign.css">
+        <link rel="icon" type="image/jpeg" href="/img/mooon_logo.jpeg">
+        <link rel="stylesheet" href="/common/styles.css">
+    </head>
+    <body>
+        <div class="navlogo">
+            <a href="/"><img class="moon" src="/img/mooon_logo.jpeg" alt="Logo"></a>
+        </div>
+        <div class="container">
+            <div class="form-container">
+                <form id="sign-in_form" action="/signup" method="POST">
+                    <h2>Sign In</h2>
+                    <div class="input-group">
+                        <label for="firstname">First Name</label>
+                        <input class="in" type="text" id="firstname" name="firstname" placeholder="First Name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="lastname">Last Name</label>
+                        <input class="in" type="text" id="lastname" name="lastname" placeholder="Last Name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="Email">Email</label>
+                        <input class="in" type="email" id="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="number">Phone Number</label>
+                        <input class="in" type="tel" id="number" name="number" placeholder="+91 Phone Number" pattern="[+]{1}[0-9]{2} [0-9]{10}" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Create Password</label>
+                        <input class="in" type="password" id="password" name="password" placeholder="Create password" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Confirm Password</label>
+                        <input class="in" type="password" id="confirm_password" name="confirm_password" placeholder="Confirm password" required>
+                    </div>
+                    <button type="submit">Sign In</button>
+                    <p>Already have an account? <a href="../log_in/login.html">Log In</a></p>
+                </form>
+            </div>
+        </div>
+    </body>
+    <script src="./sign-in.js"></script>
+</html>

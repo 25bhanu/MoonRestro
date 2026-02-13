@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="icon" type="image/jpeg" href="/img/mooon_logo.jpeg">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="/common/styles.css">
+</head>
+<body>
+    <div class="navlogo">
+        <a href="/"><img class="moon" src="/img/mooon_logo.jpeg" alt="Logo"></a>
+    </div>
+    <div class="container">
+        <div class="form-container">
+            <form action="/login" method="post">
+                <h2>Login</h2>
+                <div class="input-group">
+                    <label for="Email">Email</label>
+                    <input class="in" type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input class="in" type="password" id="password" name="password" placeholder="password" required>
+                </div>
+                <button type="submit">Login</button>
+                <p>Don't have an account? <a href="../sign_up/sign.html">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+    <script src="./script.js"></script>
+</html>

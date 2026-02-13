@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="homepage/style.css">
+        <link rel="icon" type="image/jpeg" href="/img/mooon_logo.jpeg">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <title>Moon Restro</title>
+    </head>
+    <body>  
+        <header>
+            <div class="navbar">
+                <div class="navlogo">
+                    <a href="/"><img class="moon" src="img/mooon_logo.jpeg" alt="Logo"></a>
+                </div>
+
+                <div class="navoption">
+                    <select name="category" id="category">
+                        <option value="All">All</option>
+                        <option value="DESSERT">DESSERT</option>
+                        <option value="VEG">VEG</option>
+                        <option value="NON-VEG">NON-VEG</option>
+                        <option value="FASTFOOD">FAST FOOD</option>
+                        <option value="DRINKS">DRINKS</option>
+                    </select>
+                </div>
+                
+                <div class="button">
+                    <div>
+                        <input type="text" placeholder="Search for food">
+                    </div>
+                    <button class="btn">
+                        <img class="sbutton" src="img/search icon.svg" alt="search icon">
+                    </button>
+                </div>
+
+                <div class="navlinks">
+                    <ul class="nav-link-cont">
+                        <li><a href="./my_order/index.html"><img class="ordernow" src="img/my order.png" alt=""><span >My Order</span></a></li>
+                        <li><a href="./table_booking/table.html"><img class="ordernow" src="img/appointment.png" alt=""><span >Table booking</span></a></li>
+                        <li class="guest_user"><a href="./log_in/login.html"><img class="ordernow" src="img/log-in.png" alt=""><span >Log In</span></a></li>
+                        <li><a href="./order_now/order.html"><img class="ordernow" src="img/ordernow.png" alt=""><span >Order Now</span></a></li>
+                        <li class="guest_user"><a href="./sign_up/sign.html"><img class="ordernow" src="img/sign in.png" alt=""><span >Sign In</span></a></li>
+                        <li class="user_detail"><img class="ordernow" src="img/sign in.png" alt=""><span id="user_name">UserName</span></a></li>
+                        <li><a href="../cart/cart.html"><img class="ordernow" src="img/cart.png" alt=""><span >Cart</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <div class="centerdata">
+            <div class="topcon">
+                <img class="backimage" src="img/back6.jpg" alt="food">
+                <div class="toptext">
+                    <p id="p1">Always fresh Always good</p>
+                    <p id="p2">DELICIOUS FOOD, MADE WITH PASSION</p>
+                    <button onclick="document.location='./order_now/order.html'" id="cbt">Order Now</button>
+                    <button onclick="document.location='./table_booking/table.html'" id="cbt">Table Booking</button>
+                </div>
+            </div>
+            <div class="midcon">
+                <!-- <img class="midimage" src="img/midimage3.jpg" alt="rough image"> -->
+                <div class="midtext">
+                    <p id="m1">Experience the true essence of</p>
+                    <h1>INDIAN CUISINE AT MOON RESTAURANT</h1>
+                    <p id="m2">We serve a wide variety of popular Tandoori and Balti Dishes, in a popular Delhi location. Indian food is best eaten in course to create a complete, balanced meal and enjoy your dining experience to the fullest. We pride ourselves on only using the freshest ingredients and unique cooking methods to deliver only Authentic Indian dishes right to your table. As well as dining in with us, you've also got the option of our fantastic takeaway & delivery seervice. Meaning you can now enjoy your favourate Moon dishes from the comfort of your own home.</p>
+                </div>
+            </div>
+            
+        </div>
+    </body>
+    <script src="homepage/javascript.js"></script>
+</html>

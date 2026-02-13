@@ -1,0 +1,13 @@
+.navlogo{
+    /* height: 1160px; */
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+.moon{
+    height: 40px;
+    width: 40px;
+    border-radius:50% ;
+}

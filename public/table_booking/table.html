@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Booking</title>
+    <link rel="icon" type="image/jpeg" href="/img/mooon_logo.jpeg">
+    <link rel="stylesheet" href="table.css">
+    <link rel="stylesheet" href="/common/styles.css">
+</head>
+<body>
+    <div class="navlogo">
+        <a href="/"><img class="moon" src="/img/mooon_logo.jpeg" alt="Logo"></a>
+    </div>
+    <div class="container">
+        <h2>TABLE BOOKING</h2>
+        <form>
+            <div class="form-row">
+                <input class="in" type="text" placeholder="First Name" required>
+                <input class="in" type="text" placeholder="Last Name" required>
+            </div>
+            <div class="form-row">
+                <div class="phone-field">
+                    <span>+91</span>
+                    <input class="in" type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="phone-field">
+                    <input class="in" type="email" placeholder="Email ID" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <input class="in" type="date" placeholder="Select Date" required>
+                <input class="in" type="time" placeholder="Select Time" required>
+            </div>
+            <div class="form-row">
+                <input class="in" type="number" placeholder="No. Of People" min="1" required>
+            </div>
+            
+            <textarea placeholder="Comments" rows="4"></textarea>
+           
+            <button type="submit" class="submit-btn">SUBMIT BOOKING</button>
+        </form>
+    </div>
+</body>
+</html>
